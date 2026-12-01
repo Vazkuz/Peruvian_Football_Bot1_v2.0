@@ -5,7 +5,7 @@
   "estado": "jugado",
   "local": {
     "club_id": "76945",
-    "goles": 2,
+    "goles": 1,
     "bonos": {
       "localia": 0,
       "racha": 2,
@@ -520,7 +520,19 @@
   "suspendidos": {},
   "votacion": {
     "tipo": "mesa",
-    "opcion": 8
+    "opcion": 8,
+    "votos": [
+      0,
+      3,
+      0
+    ]
   },
-  "fecha_fifa": null
+  "fecha_fifa": null,
+  "mesa": {
+    "ganador": "random",
+    "original": {
+      "local": 2,
+      "visita": 1
+    }
+  }
 }
