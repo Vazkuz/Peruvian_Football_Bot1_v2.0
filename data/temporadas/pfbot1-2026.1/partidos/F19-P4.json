@@ -501,7 +501,19 @@
   "suspendidos": {},
   "votacion": {
     "tipo": "mesa",
-    "opcion": 5
+    "opcion": 5,
+    "votos": [
+      2,
+      1,
+      1
+    ]
   },
-  "fecha_fifa": null
+  "fecha_fifa": null,
+  "mesa": {
+    "ganador": "no_procede",
+    "original": {
+      "local": 1,
+      "visita": 3
+    }
+  }
 }
