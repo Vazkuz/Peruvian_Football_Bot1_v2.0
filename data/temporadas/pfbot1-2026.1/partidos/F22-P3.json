@@ -559,7 +559,14 @@
     "jugador": {
       "id": "727998",
       "nombre": "Yorman Zapata"
-    }
+    },
+    "votos": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "fechas": 3
   },
   "fecha_fifa": null
 }
