@@ -1,0 +1,513 @@
+{
+  "partido_id": "F24-P2",
+  "fecha": 24,
+  "semilla": 3931405370,
+  "estado": "jugado",
+  "local": {
+    "club_id": "17479",
+    "goles": 2,
+    "bonos": {
+      "localia": 1,
+      "racha": -1,
+      "g5": 0
+    }
+  },
+  "visita": {
+    "club_id": "6593",
+    "goles": 0,
+    "bonos": {
+      "racha": -1,
+      "g5": 0
+    }
+  },
+  "alineaciones": {
+    "17479": {
+      "formacion": "4-1-4-1",
+      "casillas": [
+        {
+          "casilla": 1,
+          "rol": "arquero",
+          "titular": {
+            "id": "325709",
+            "nombre": "Steven Rivadeneyra"
+          },
+          "suplente": {
+            "id": "217130",
+            "nombre": "Daniel Prieto"
+          }
+        },
+        {
+          "casilla": 2,
+          "rol": "lateral_izq",
+          "titular": {
+            "id": "332776",
+            "nombre": "Anthony Gordillo"
+          },
+          "suplente": {
+            "id": "515413",
+            "nombre": "Jesús Mendieta"
+          }
+        },
+        {
+          "casilla": 3,
+          "rol": "central",
+          "titular": {
+            "id": "974335",
+            "nombre": "Román Suárez"
+          },
+          "suplente": {
+            "id": "764367",
+            "nombre": "Williams Guzmán"
+          }
+        },
+        {
+          "casilla": 4,
+          "rol": "central",
+          "titular": {
+            "id": "441758",
+            "nombre": "José Luján"
+          },
+          "suplente": {
+            "id": "827586",
+            "nombre": "Juan Quiñones"
+          }
+        },
+        {
+          "casilla": 5,
+          "rol": "lateral_der",
+          "titular": {
+            "id": "653484",
+            "nombre": "Erick Perleche"
+          },
+          "suplente": {
+            "id": "966369",
+            "nombre": "Stefano Fernández"
+          }
+        },
+        {
+          "casilla": 6,
+          "rol": "volante_defensivo",
+          "titular": {
+            "id": "872158",
+            "nombre": "Germán Díaz"
+          },
+          "suplente": {
+            "id": "741594",
+            "nombre": "Franchesco Flores"
+          }
+        },
+        {
+          "casilla": 7,
+          "rol": "volante_extremo_izq",
+          "titular": {
+            "id": "212309",
+            "nombre": "Cristian Penilla"
+          },
+          "suplente": {
+            "id": "1082743",
+            "nombre": "Jorge del Castillo"
+          }
+        },
+        {
+          "casilla": 8,
+          "rol": "volante_central",
+          "titular": {
+            "id": "1225745",
+            "nombre": "Hernan Lupu"
+          },
+          "suplente": {
+            "id": "1149628",
+            "nombre": "Juan Delgado"
+          }
+        },
+        {
+          "casilla": 9,
+          "rol": "volante_central",
+          "titular": {
+            "id": "857805",
+            "nombre": "Jimmy Pérez"
+          },
+          "suplente": {
+            "id": "563817",
+            "nombre": "Alejo Antilef"
+          }
+        },
+        {
+          "casilla": 10,
+          "rol": "volante_extremo_der",
+          "titular": {
+            "id": "870966",
+            "nombre": "Guillermo Larios"
+          },
+          "suplente": {
+            "id": "981694",
+            "nombre": "Ariel Muñoz"
+          }
+        },
+        {
+          "casilla": 11,
+          "rol": "delantero",
+          "titular": {
+            "id": "696729",
+            "nombre": "José María Ingratti"
+          },
+          "suplente": {
+            "id": "254123",
+            "nombre": "Jairo Molina"
+          }
+        }
+      ]
+    },
+    "6593": {
+      "formacion": "3-4-1-2",
+      "casillas": [
+        {
+          "casilla": 1,
+          "rol": "arquero",
+          "titular": {
+            "id": "643063",
+            "nombre": "Diego Romero"
+          },
+          "suplente": {
+            "id": "352338",
+            "nombre": "Miguel Vargas"
+          }
+        },
+        {
+          "casilla": 2,
+          "rol": "central",
+          "titular": {
+            "id": "619072",
+            "nombre": "Caín Fara"
+          },
+          "suplente": {
+            "id": "441344",
+            "nombre": "Matías Di Benedetto"
+          }
+        },
+        {
+          "casilla": 3,
+          "rol": "central",
+          "titular": {
+            "id": "457058",
+            "nombre": "Williams Riveros"
+          },
+          "suplente": {
+            "id": "94437",
+            "nombre": "Aldo Corzo"
+          }
+        },
+        {
+          "casilla": 4,
+          "rol": "central",
+          "titular": {
+            "id": "142745",
+            "nombre": "Anderson Santamaría"
+          },
+          "suplente": {
+            "id": "1554020",
+            "nombre": "Joaquín Verde"
+          }
+        },
+        {
+          "casilla": 5,
+          "rol": "volante_extremo_izq",
+          "titular": {
+            "id": "965846",
+            "nombre": "César Inga"
+          },
+          "suplente": {
+            "id": "424024",
+            "nombre": "Héctor Fértoli"
+          }
+        },
+        {
+          "casilla": 6,
+          "rol": "volante_defensivo",
+          "titular": {
+            "id": "486265",
+            "nombre": "Jorge Murrugarra"
+          },
+          "suplente": {
+            "id": "490717",
+            "nombre": "Jairo Concha"
+          }
+        },
+        {
+          "casilla": 7,
+          "rol": "volante_defensivo",
+          "titular": {
+            "id": "77125",
+            "nombre": "Horacio Calcaterra"
+          },
+          "suplente": {
+            "id": "637902",
+            "nombre": "Juan Manuel Requena"
+          }
+        },
+        {
+          "casilla": 8,
+          "rol": "volante_extremo_der",
+          "titular": {
+            "id": "189236",
+            "nombre": "Andy Polo"
+          },
+          "suplente": {
+            "id": "396920",
+            "nombre": "Lisandro Alzugaray"
+          }
+        },
+        {
+          "casilla": 9,
+          "rol": "mediapunta",
+          "titular": {
+            "id": "194998",
+            "nombre": "Edison Flores"
+          },
+          "suplente": {
+            "id": "871655",
+            "nombre": "Piero Quispe"
+          }
+        },
+        {
+          "casilla": 10,
+          "rol": "delantero",
+          "titular": {
+            "id": "738716",
+            "nombre": "Álex Valera"
+          },
+          "suplente": {
+            "id": "458461",
+            "nombre": "José Rivera"
+          }
+        },
+        {
+          "casilla": 11,
+          "rol": "delantero",
+          "titular": {
+            "id": "130394",
+            "nombre": "Gianluca Lapadula"
+          },
+          "suplente": {
+            "id": "337070",
+            "nombre": "Sekou Gassama"
+          }
+        }
+      ]
+    }
+  },
+  "eventos": [
+    {
+      "tipo": "gol",
+      "club_id": "17479",
+      "tiempo": 1,
+      "minuto": 0,
+      "casilla": 10,
+      "jugador": {
+        "id": "870966",
+        "nombre": "Guillermo Larios"
+      },
+      "penal": false
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "17479",
+      "tiempo": 1,
+      "minuto": 4,
+      "casilla": 11,
+      "ventana": 1,
+      "sale": {
+        "id": "696729",
+        "nombre": "José María Ingratti"
+      },
+      "entra": {
+        "id": "254123",
+        "nombre": "Jairo Molina"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "17479",
+      "tiempo": 1,
+      "minuto": 12,
+      "casilla": 1,
+      "jugador": {
+        "id": "325709",
+        "nombre": "Steven Rivadeneyra"
+      }
+    },
+    {
+      "tipo": "gol",
+      "club_id": "17479",
+      "tiempo": 1,
+      "minuto": 25,
+      "casilla": 7,
+      "jugador": {
+        "id": "212309",
+        "nombre": "Cristian Penilla"
+      },
+      "penal": false
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "17479",
+      "tiempo": 2,
+      "minuto": 3,
+      "casilla": 7,
+      "ventana": 2,
+      "sale": {
+        "id": "212309",
+        "nombre": "Cristian Penilla"
+      },
+      "entra": {
+        "id": "1082743",
+        "nombre": "Jorge del Castillo"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "17479",
+      "tiempo": 2,
+      "minuto": 3,
+      "casilla": 5,
+      "ventana": 2,
+      "sale": {
+        "id": "653484",
+        "nombre": "Erick Perleche"
+      },
+      "entra": {
+        "id": "966369",
+        "nombre": "Stefano Fernández"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 20,
+      "casilla": 7,
+      "jugador": {
+        "id": "77125",
+        "nombre": "Horacio Calcaterra"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 31,
+      "casilla": 6,
+      "jugador": {
+        "id": "486265",
+        "nombre": "Jorge Murrugarra"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 34,
+      "casilla": 6,
+      "jugador": {
+        "id": "486265",
+        "nombre": "Jorge Murrugarra"
+      }
+    },
+    {
+      "tipo": "roja",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 34,
+      "casilla": 6,
+      "jugador": {
+        "id": "486265",
+        "nombre": "Jorge Murrugarra"
+      },
+      "doble_amarilla": true
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "17479",
+      "tiempo": 2,
+      "minuto": 36,
+      "casilla": 2,
+      "ventana": 3,
+      "sale": {
+        "id": "332776",
+        "nombre": "Anthony Gordillo"
+      },
+      "entra": {
+        "id": "515413",
+        "nombre": "Jesús Mendieta"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 36,
+      "casilla": 11,
+      "ventana": 1,
+      "sale": {
+        "id": "130394",
+        "nombre": "Gianluca Lapadula"
+      },
+      "entra": {
+        "id": "337070",
+        "nombre": "Sekou Gassama"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 39,
+      "casilla": 3,
+      "ventana": 2,
+      "sale": {
+        "id": "457058",
+        "nombre": "Williams Riveros"
+      },
+      "entra": {
+        "id": "94437",
+        "nombre": "Aldo Corzo"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 45,
+      "casilla": 5,
+      "ventana": 3,
+      "sale": {
+        "id": "965846",
+        "nombre": "César Inga"
+      },
+      "entra": {
+        "id": "424024",
+        "nombre": "Héctor Fértoli"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "6593",
+      "tiempo": 2,
+      "minuto": 45,
+      "casilla": 9,
+      "ventana": 3,
+      "sale": {
+        "id": "194998",
+        "nombre": "Edison Flores"
+      },
+      "entra": {
+        "id": "871655",
+        "nombre": "Piero Quispe"
+      }
+    }
+  ],
+  "fin": null,
+  "suspendidos": {},
+  "votacion": null,
+  "fecha_fifa": null
+}
