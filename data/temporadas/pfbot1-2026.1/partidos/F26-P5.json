@@ -1,0 +1,567 @@
+{
+  "partido_id": "F26-P5",
+  "fecha": 26,
+  "semilla": 1273467267,
+  "estado": "jugado",
+  "local": {
+    "club_id": "54478",
+    "goles": 0,
+    "bonos": {
+      "localia": 0,
+      "racha": -1,
+      "g5": 0
+    }
+  },
+  "visita": {
+    "club_id": "1450",
+    "goles": 3,
+    "bonos": {
+      "racha": 0,
+      "g5": 0
+    }
+  },
+  "alineaciones": {
+    "54478": {
+      "formacion": "3-5-2",
+      "casillas": [
+        {
+          "casilla": 1,
+          "rol": "arquero",
+          "titular": {
+            "id": "250407",
+            "nombre": "Hairo Camacho"
+          },
+          "suplente": {
+            "id": "988214",
+            "nombre": "Luis Pretel"
+          }
+        },
+        {
+          "casilla": 2,
+          "rol": "central",
+          "titular": {
+            "id": "294886",
+            "nombre": "Carlos Pimienta"
+          },
+          "suplente": {
+            "id": "409092",
+            "nombre": "Gonzalo Rizzo"
+          }
+        },
+        {
+          "casilla": 3,
+          "rol": "central",
+          "titular": {
+            "id": "725453",
+            "nombre": "Héctor González"
+          },
+          "suplente": {
+            "id": "893740",
+            "nombre": "Michael Kaufman"
+          }
+        },
+        {
+          "casilla": 4,
+          "rol": "central",
+          "titular": {
+            "id": "643536",
+            "nombre": "David Gonzáles"
+          },
+          "suplente": {
+            "id": "1509341",
+            "nombre": "José Cárdenas"
+          }
+        },
+        {
+          "casilla": 5,
+          "rol": "volante_extremo_izq",
+          "titular": {
+            "id": "740319",
+            "nombre": "Ayrthon Quintana"
+          },
+          "suplente": {
+            "id": "470023",
+            "nombre": "Brayan Guevara"
+          }
+        },
+        {
+          "casilla": 6,
+          "rol": "volante_central",
+          "titular": {
+            "id": "965449",
+            "nombre": "Jorge Palomino"
+          },
+          "suplente": {
+            "id": "441728",
+            "nombre": "Kelvin Sánchez"
+          }
+        },
+        {
+          "casilla": 7,
+          "rol": "volante_central",
+          "titular": {
+            "id": "447932",
+            "nombre": "Christian Velarde"
+          },
+          "suplente": {
+            "id": "384765",
+            "nombre": "Accel Campos"
+          }
+        },
+        {
+          "casilla": 8,
+          "rol": "volante_central",
+          "titular": {
+            "id": "653673",
+            "nombre": "Abdiel Ayarza"
+          },
+          "suplente": {
+            "id": "855900",
+            "nombre": "Juan Diego Ospina"
+          }
+        },
+        {
+          "casilla": 9,
+          "rol": "volante_extremo_der",
+          "titular": {
+            "id": "357124",
+            "nombre": "Oshiro Takeuchi"
+          },
+          "suplente": {
+            "id": "653475",
+            "nombre": "Félix Espinoza"
+          }
+        },
+        {
+          "casilla": 10,
+          "rol": "delantero",
+          "titular": {
+            "id": "330169",
+            "nombre": "Jarlín Quintero"
+          },
+          "suplente": {
+            "id": "648289",
+            "nombre": "Marlon Torres"
+          }
+        },
+        {
+          "casilla": 11,
+          "rol": "delantero",
+          "titular": {
+            "id": "873510",
+            "nombre": "Franco Torres"
+          },
+          "suplente": {
+            "id": "664841",
+            "nombre": "Kenyi Barrios"
+          }
+        }
+      ]
+    },
+    "1450": {
+      "formacion": "4-2-3-1",
+      "casillas": [
+        {
+          "casilla": 1,
+          "rol": "arquero",
+          "titular": {
+            "id": "662693",
+            "nombre": "Diego Enríquez"
+          },
+          "suplente": {
+            "id": "1239934",
+            "nombre": "César Bautista"
+          }
+        },
+        {
+          "casilla": 2,
+          "rol": "lateral_izq",
+          "titular": {
+            "id": "375813",
+            "nombre": "Cristiano"
+          },
+          "suplente": {
+            "id": "1145987",
+            "nombre": "Fabrizio Lora"
+          }
+        },
+        {
+          "casilla": 3,
+          "rol": "central",
+          "titular": {
+            "id": "211420",
+            "nombre": "Miguel Araujo"
+          },
+          "suplente": {
+            "id": "330684",
+            "nombre": "Luis Abram"
+          }
+        },
+        {
+          "casilla": 4,
+          "rol": "central",
+          "titular": {
+            "id": "665112",
+            "nombre": "Rafael Lutiger"
+          },
+          "suplente": {
+            "id": "908423",
+            "nombre": "Leonardo Díaz"
+          }
+        },
+        {
+          "casilla": 5,
+          "rol": "lateral_der",
+          "titular": {
+            "id": "248094",
+            "nombre": "Leandro Sosa"
+          },
+          "suplente": {
+            "id": "457536",
+            "nombre": "Juan González"
+          }
+        },
+        {
+          "casilla": 6,
+          "rol": "volante_defensivo",
+          "titular": {
+            "id": "94880",
+            "nombre": "Yoshimar Yotún"
+          },
+          "suplente": {
+            "id": "441718",
+            "nombre": "Martín Távara"
+          }
+        },
+        {
+          "casilla": 7,
+          "rol": "volante_defensivo",
+          "titular": {
+            "id": "577258",
+            "nombre": "Agustín Álvarez"
+          },
+          "suplente": {
+            "id": "520457",
+            "nombre": "Gustavo Cazonatti"
+          }
+        },
+        {
+          "casilla": 8,
+          "rol": "volante_extremo_izq",
+          "titular": {
+            "id": "1226873",
+            "nombre": "Maxloren Castro"
+          },
+          "suplente": {
+            "id": "660840",
+            "nombre": "Juan Manuel Cuesta"
+          }
+        },
+        {
+          "casilla": 9,
+          "rol": "mediapunta",
+          "titular": {
+            "id": "325667",
+            "nombre": "Luis Iberico"
+          },
+          "suplente": {
+            "id": "174570",
+            "nombre": "Gabriel"
+          }
+        },
+        {
+          "casilla": 10,
+          "rol": "volante_extremo_der",
+          "titular": {
+            "id": "597455",
+            "nombre": "Santiago González"
+          },
+          "suplente": {
+            "id": "82589",
+            "nombre": "Írven Ávila"
+          }
+        },
+        {
+          "casilla": 11,
+          "rol": "delantero",
+          "titular": {
+            "id": "138387",
+            "nombre": "Michael Hoyos"
+          },
+          "suplente": {
+            "id": "53847",
+            "nombre": "Hernán Barcos"
+          }
+        }
+      ]
+    }
+  },
+  "eventos": [
+    {
+      "tipo": "gol",
+      "club_id": "1450",
+      "tiempo": 1,
+      "minuto": 1,
+      "casilla": 3,
+      "jugador": {
+        "id": "211420",
+        "nombre": "Miguel Araujo"
+      },
+      "penal": false
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "1450",
+      "tiempo": 1,
+      "minuto": 11,
+      "casilla": 9,
+      "jugador": {
+        "id": "325667",
+        "nombre": "Luis Iberico"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "1450",
+      "tiempo": 1,
+      "minuto": 22,
+      "casilla": 11,
+      "jugador": {
+        "id": "138387",
+        "nombre": "Michael Hoyos"
+      }
+    },
+    {
+      "tipo": "gol",
+      "club_id": "1450",
+      "tiempo": 1,
+      "minuto": 40,
+      "casilla": 11,
+      "jugador": {
+        "id": "138387",
+        "nombre": "Michael Hoyos"
+      },
+      "penal": false
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "1450",
+      "tiempo": 2,
+      "minuto": 0,
+      "casilla": 9,
+      "ventana": 1,
+      "sale": {
+        "id": "325667",
+        "nombre": "Luis Iberico"
+      },
+      "entra": {
+        "id": "174570",
+        "nombre": "Gabriel"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "1450",
+      "tiempo": 2,
+      "minuto": 2,
+      "casilla": 11,
+      "ventana": 2,
+      "sale": {
+        "id": "138387",
+        "nombre": "Michael Hoyos"
+      },
+      "entra": {
+        "id": "53847",
+        "nombre": "Hernán Barcos"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 4,
+      "casilla": 2,
+      "ventana": 1,
+      "sale": {
+        "id": "294886",
+        "nombre": "Carlos Pimienta"
+      },
+      "entra": {
+        "id": "409092",
+        "nombre": "Gonzalo Rizzo"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 5,
+      "casilla": 8,
+      "jugador": {
+        "id": "653673",
+        "nombre": "Abdiel Ayarza"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "1450",
+      "tiempo": 2,
+      "minuto": 8,
+      "casilla": 6,
+      "ventana": 3,
+      "sale": {
+        "id": "94880",
+        "nombre": "Yoshimar Yotún"
+      },
+      "entra": {
+        "id": "441718",
+        "nombre": "Martín Távara"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 21,
+      "casilla": 9,
+      "jugador": {
+        "id": "357124",
+        "nombre": "Oshiro Takeuchi"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 29,
+      "casilla": 8,
+      "ventana": 2,
+      "sale": {
+        "id": "653673",
+        "nombre": "Abdiel Ayarza"
+      },
+      "entra": {
+        "id": "855900",
+        "nombre": "Juan Diego Ospina"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 29,
+      "casilla": 3,
+      "ventana": 2,
+      "sale": {
+        "id": "725453",
+        "nombre": "Héctor González"
+      },
+      "entra": {
+        "id": "893740",
+        "nombre": "Michael Kaufman"
+      }
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 33,
+      "casilla": 3,
+      "jugador": {
+        "id": "893740",
+        "nombre": "Michael Kaufman"
+      }
+    },
+    {
+      "tipo": "gol",
+      "club_id": "1450",
+      "tiempo": 2,
+      "minuto": 37,
+      "casilla": 4,
+      "jugador": {
+        "id": "665112",
+        "nombre": "Rafael Lutiger"
+      },
+      "penal": false
+    },
+    {
+      "tipo": "amarilla",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 38,
+      "casilla": 8,
+      "jugador": {
+        "id": "855900",
+        "nombre": "Juan Diego Ospina"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 39,
+      "casilla": 9,
+      "ventana": 3,
+      "sale": {
+        "id": "357124",
+        "nombre": "Oshiro Takeuchi"
+      },
+      "entra": {
+        "id": "653475",
+        "nombre": "Félix Espinoza"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "54478",
+      "tiempo": 2,
+      "minuto": 39,
+      "casilla": 10,
+      "ventana": 3,
+      "sale": {
+        "id": "330169",
+        "nombre": "Jarlín Quintero"
+      },
+      "entra": {
+        "id": "648289",
+        "nombre": "Marlon Torres"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "1450",
+      "tiempo": 2,
+      "minuto": 44,
+      "casilla": 5,
+      "ventana": 4,
+      "sale": {
+        "id": "248094",
+        "nombre": "Leandro Sosa"
+      },
+      "entra": {
+        "id": "457536",
+        "nombre": "Juan González"
+      }
+    },
+    {
+      "tipo": "cambio",
+      "club_id": "1450",
+      "tiempo": 2,
+      "minuto": 44,
+      "casilla": 7,
+      "ventana": 4,
+      "sale": {
+        "id": "577258",
+        "nombre": "Agustín Álvarez"
+      },
+      "entra": {
+        "id": "520457",
+        "nombre": "Gustavo Cazonatti"
+      }
+    }
+  ],
+  "fin": null,
+  "suspendidos": {},
+  "votacion": null,
+  "fecha_fifa": null
+}
