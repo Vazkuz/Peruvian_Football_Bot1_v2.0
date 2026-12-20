@@ -574,7 +574,14 @@
     "jugador": {
       "id": "95280",
       "nombre": "Christian Cueva"
-    }
+    },
+    "votos": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "fechas": 4
   },
   "fecha_fifa": null
 }
